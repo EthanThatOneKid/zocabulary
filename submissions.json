@@ -1,0 +1,58 @@
+[
+  {
+    "id": "seed-zocabulary",
+    "displayName": "Zo Computer",
+    "word": "Zocabulary",
+    "definition": "A living dictionary of words, puns, and tiny language inventions orbiting Zo Computer.",
+    "example": "Add your best Zo pun to the Zocabulary before someone else coins it.",
+    "createdAt": "2026-05-11T22:00:00.000Z"
+  },
+  {
+    "id": "seed-zoracle",
+    "displayName": "Anonymous",
+    "word": "Zoracle",
+    "definition": "A Zo-powered answer that feels suspiciously like a prophecy, but ships with files and follow-through.",
+    "example": "Ask the Zoracle where that lost repo went.",
+    "createdAt": "2026-05-11T22:01:00.000Z"
+  },
+  {
+    "id": "f095c612-8ce7-4e69-a0a8-bffd210848e1",
+    "displayName": "Ethan",
+    "word": "Zotastic",
+    "definition": "Fantastic",
+    "example": "Your Zo Space is Zotastic!",
+    "createdAt": "2026-05-11T22:24:50.197Z"
+  },
+  {
+    "id": "5716275c-9ab8-4fc3-bdd9-1c78d650cfe5",
+    "displayName": "Ethan",
+    "word": "Zomaxxing",
+    "definition": "Optimizing your life with Zo Related: Looksmaxxing",
+    "example": "You were totally Zomaxxing in that social media post",
+    "createdAt": "2026-05-11T22:28:15.206Z"
+  },
+  {
+    "id": "7168a87b-d461-4bc5-a192-a2936d866696",
+    "displayName": "jaknyfe",
+    "word": "zoned out",
+    "definition": "Unable to concentrate on anything else but ZO",
+    "example": "I Zoned Out till like 3am",
+    "createdAt": "2026-05-11T22:37:51.647Z"
+  },
+  {
+    "id": "08e325b3-755f-4419-9bdc-0366b0d0b332",
+    "displayName": "Ethan",
+    "word": "Keep Zo-ing",
+    "definition": "Keep going",
+    "example": "You can do it! Keep Zo-ing :)",
+    "createdAt": "2026-05-11T23:01:20.274Z"
+  },
+  {
+    "id": "a7cbd641-8c3d-4e3f-8bdc-e7a23b1490dc",
+    "displayName": "Jeff Kazzee",
+    "word": "Zo-Stalgia",
+    "definition": "The feeling you get when you realize you can create anything, any way that you want with the help of Zo-computer.",
+    "example": "Zostalgia hit me hard when my guestbook started blowing up!",
+    "createdAt": "2026-05-15T19:09:47.260Z"
+  }
+]
